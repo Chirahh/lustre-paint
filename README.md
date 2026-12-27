@@ -7,10 +7,31 @@ Built with Vite, vanilla ES modules, Three.js and hand-written WebGL shaders. No
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # production bundle in dist/
+npm run dev        # local preview on http://localhost:5173
+npm run build      # builds the ready-to-host site into docs/
 npm run preview    # serve the production build on http://localhost:4173
 ```
+
+## Live site
+
+**https://chirahh.github.io/lustre-paint/**
+
+The site is hosted for free on GitHub Pages from the public repository
+[Chirahh/lustre-paint](https://github.com/Chirahh/lustre-paint). GitHub Pages serves the
+committed `docs/` folder straight from `main`, so nothing runs on a local machine.
+
+To publish an update:
+
+```bash
+npm run build
+git add -A
+git commit -m "Describe the change"
+git push
+```
+
+The live site refreshes about a minute after the push. To use your own address (for example
+`lustre.studio`), add it under the repository's **Settings → Pages → Custom domain** and point
+a CNAME record at `chirahh.github.io`.
 
 ## What's inside
 
